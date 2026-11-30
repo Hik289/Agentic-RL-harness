@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: If you use this repository, please cite it using the metadata below.
+title: Learning to Control LLM Agent Harnesses with Offline Reinforcement Learning
+type: software
+authors:
+- given-names: Haiwen
+  family-names: Yi
+- given-names: Xinyuan
+  family-names: Song
+repository-code: https://github.com/Hik289/Agentic-RL-harness
