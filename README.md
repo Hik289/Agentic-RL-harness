@@ -12,7 +12,9 @@ Code release for **Learning to Control LLM Agent Harnesses with Offline Reinforc
 The project treats an agentic harness as an outer-loop control policy over a fixed LLM executor. A lightweight offline RL controller learns when to read, draft, verify, revise, retrieve evidence, and submit by optimizing rubric-grounded trajectory returns rather than changing the underlying LLM.
 
 <p align="center">
-  <img src="figures/intuition.png" width="900" alt="Offline controller learning and harness execution">
+  <a href="figures/intuition.pdf"><img src="figures/intuition.png" width="900" alt="Offline controller learning and harness execution"></a>
+  <br>
+  <a href="figures/intuition.pdf">Download figure (PDF with selectable text)</a>
 </p>
 
 ## At A Glance
